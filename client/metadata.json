@@ -1,0 +1,8 @@
+
+{
+  "name": "ShopPhone - Modern Mobile Store",
+  "description": "A high-performance, responsive e-commerce platform for mobile phones built with React, TypeScript, and Tailwind CSS. Features include product management, cart logic, QR payment simulation, and an admin dashboard.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
